@@ -8,3 +8,4 @@ mobile fail/
 *.log
 .vite/
 package-lock.json
+index.html
